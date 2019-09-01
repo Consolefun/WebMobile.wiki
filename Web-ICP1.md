@@ -1,4 +1,4 @@
-# Welcome to the WebMobile-week1 wiki!
+# Welcome to the WebDevelopment-week1 wiki!
 
 # This was my first project created using Github.
 - How to use Github - steps:
