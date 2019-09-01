@@ -13,4 +13,4 @@
 - This is the class sheet which shows syllabus and class materials of the class.
   - [class sheet](https://docs.google.com/spreadsheets/d/1KZx4TbMLeN5og03puJM4E9_mdIxNQl32rwwg6MUmeb0/edit#gid=927910594)
 - This is the screenshot of the GitHub repository WebMobile-week1
-![image-ICP1](https://github.com/Consolefun/WebMobile-week1/blob/master/Documentation/Repo_Screenshot.png)
+![image-ICP1](https://github.com/Consolefun/WebMobile/blob/master/Web_Development/Web_ICP1/Documentation/Repo_Screenshot.png)
