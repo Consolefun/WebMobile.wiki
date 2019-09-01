@@ -20,7 +20,7 @@
        <*video controls>
                <*source src = "Crazy Frog - Axel F.mp4" type = "video/mp4">
            </video*>
-    7. This is the final product.
+    7. index.html is located inside Index folder in Web_ICP2 folder and this is the final product.
       
        * [index_demonslayer_top](https://user-images.githubusercontent.com/46702069/64070931-70d64600-cc33-11e9-8aa2-e0415a690035.png)
        * [index_demonslayer_bottom](https://user-images.githubusercontent.com/46702069/64070911-45ebf200-cc33-11e9-8397-4dfd442f74e5.png)
