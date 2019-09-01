@@ -1,6 +1,6 @@
 # Welcome to the WebDevelopment-week2 wiki!
 
-1. **Steps I took to create my first HTML website:**
+1. **Steps I took to complete HTML task:**
    1. I created an index.html file with Webstorm.
    2. I then create a  header and put it in the middle use inline style css - 
        h1{
