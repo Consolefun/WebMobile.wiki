@@ -12,7 +12,7 @@
 
 - This is the class sheet which shows syllabus and class materials of the class.
   - [class sheet](https://docs.google.com/spreadsheets/d/1KZx4TbMLeN5og03puJM4E9_mdIxNQl32rwwg6MUmeb0/edit#gid=927910594)
-- This is the screenshot of the GitHub repository WebMobile-week1 before completion
- - ![image-ICP1](https://github.com/Consolefun/WebMobile/blob/master/Web_Development/Web_ICP1/Documentation/Repo_Screenshot.png)
-- This is the screenshot of the GitHub repository WebMobile-week1 aftercompletion
- - ![Repo_after](https://user-images.githubusercontent.com/46702069/64070677-b98a0100-cc2b-11e9-9157-388fd5cb42bb.png)
+- This is the screenshot of the GitHub repository WebMobile-week1 before completion.
+  - ![image-ICP1](https://github.com/Consolefun/WebMobile/blob/master/Web_Development/Web_ICP1/Documentation/Repo_Screenshot.png)
+- This is the screenshot of the GitHub repository WebMobile-week1 after completion.
+  - ![Repo_after](https://user-images.githubusercontent.com/46702069/64070677-b98a0100-cc2b-11e9-9157-388fd5cb42bb.png)
