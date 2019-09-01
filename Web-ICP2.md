@@ -24,5 +24,21 @@
       
        * [index_demonslayer_top](https://user-images.githubusercontent.com/46702069/64070931-70d64600-cc33-11e9-8aa2-e0415a690035.png)
        * [index_demonslayer_bottom](https://user-images.githubusercontent.com/46702069/64070911-45ebf200-cc33-11e9-8397-4dfd442f74e5.png)
+2. **Steps I took to complete the CSS task:**
+   1. I created a new project and copy the google page index file and style CSS file from in class folder over into my Webstorm folder.
+   2. I added two images one is the bell icon and the other is my profile pic under unorder list with nav-bar id then resize them using following CSS code
+      * .image-cropper{
+          width: 50px;
+          height: 50px;
+          position: relative;
+          overflow: hidden;
+          border-radius: 50%;
+        }
+        * .profile-pic{
+          display: inline;
+          margin-left: -40%; /* center the image*/
+          height: 90%;
+          width: auto;
+        }
 
 
