@@ -43,6 +43,22 @@
    3. Finally, I used inline CSS style to move all the images tabs under the google search bar and style them on the same line as the img src.
    4. Here is the final result:
       * ![google_page](https://user-images.githubusercontent.com/46702069/64072026-0fbb6c00-cc4d-11e9-9189-7b570f297dee.png)
+   5. For the grid box (part 3 of CSS task). I used grid_container class that I created in HTML and used inline css style to reposition the grid box on index.html page. 
+      * .grid_container{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        justify-content: space-evenly;
+        position: absolute;
+        left: 800px;
+        bottom: 80px;
+    }
+      * .grid_container > div{
+        width: 70px;
+        height: 70px;
+        margin: 8px;
+    }
+   6. The grid box image: 
+      * ![grid_box](https://user-images.githubusercontent.com/46702069/64072071-43e35c80-cc4e-11e9-82a2-6ecb53999422.png)
 
 # This was created by William Hoang
 
