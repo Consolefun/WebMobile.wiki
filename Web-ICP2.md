@@ -1,0 +1,28 @@
+# Welcome to the WebDevelopment-week2 wiki!
+
+1. **Steps I took to create my first HTML website:**
+   1. I created an index.html file with Webstorm.
+   2. I then create a  header and put it in the middle use inline style css - 
+       h1{
+          color:purple;
+        text-align: center;
+         }
+   3. I then create a header 2 under an unordered list for all the characters images
+   4. I then upload the images and used inline style css to reposition all images and texts under them and used a class img_text - 
+       .img_text{
+          text-align: center;
+          width: 200px;
+          float: left;
+          margin-right: 1%;
+                }
+    5. I then created a summary about the anime wrapped in an order list. words in the summary contain multiple inline elements
+    6. I created an MP4 video inside html file with the control
+       <*video controls>
+               <*source src = "Crazy Frog - Axel F.mp4" type = "video/mp4">
+           </video*>
+    7. This is the final product.
+       * [index_demonslayer_top](https://user-images.githubusercontent.com/46702069/64070911-45ebf200-cc33-11e9-8397-4dfd442f74e5.png)
+
+       * [index_demonslayer_bottom](https://user-images.githubusercontent.com/46702069/64070931-70d64600-cc33-11e9-8aa2-e0415a690035.png)
+
+
