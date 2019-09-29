@@ -1,4 +1,4 @@
-# Welcome to Web development-week5 wiki!
+# Welcome to Web development-week 5 wiki!
 
 1. **Steps I took to complete To Do List App:**
     1. In HTML. I Set item string to Angular ngModel, used click to call functions define in TypeScript-->
