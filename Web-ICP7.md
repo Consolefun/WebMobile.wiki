@@ -1,6 +1,6 @@
 # Welcome to Web Development-week 7 Wiki!
 
-# To run this application enter (npm run start) in the command prompt and the url for this web page is http://locahost:3000
+# To run this application enter (npm run start) in the command prompt and the url for this web page is http://localhost:3000
 - **Steps i took to successfully complete library Books into MongoDB database System application:**
    - First, Inside book.js under routes folder. I implemented two functions for updating book information base on id and delete the book base on id.
 ![book.js](https://user-images.githubusercontent.com/46702069/66262543-16875280-e7a8-11e9-9e04-dfcd47e3449c.png)
