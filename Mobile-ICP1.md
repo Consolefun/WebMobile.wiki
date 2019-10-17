@@ -4,13 +4,13 @@
    - Second, inside activity_main.XML file I created the layout for the login page, then in main.java created variables that associated with the ids inside the layout
    - third, inside main.java file I created a validate() function which check for invalid passwords and also set one password for admin user and set a login button when user click it will navigate to the homepage.
 
-public class MainActivity extends AppCompatActivity {
-    //Set variables for buttons and views
-    private EditText usernameText;
-    private EditText passwordText;
-    private TextView errorText;
-    private Button Login;
-    private boolean validationCheck = false;
+public class MainActivity extends AppCompatActivity {<br>
+    //Set variables for buttons and views<br>
+    private EditText usernameText;<br>
+    private EditText passwordText;<br>
+    private TextView errorText;<br>
+    private Button Login;<br>
+    private boolean validationCheck = false;<br>
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
