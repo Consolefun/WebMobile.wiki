@@ -52,7 +52,7 @@ public class MainActivity extends AppCompatActivity {<br>
             startActivity(intent);
         }
     }
-    - Finally, I created a layout for homepage and inside Home.java I set the logout button to navigate back to the login page.
+   - Finally, I created a layout for homepage and inside Home.java I set the logout button to navigate back to the login page.
 # Login page
 ![Login Page](https://user-images.githubusercontent.com/46702069/66969272-9afe8e80-f04e-11e9-85b4-041b676c0efa.png)
 # Home page
