@@ -28,7 +28,7 @@ try{<br>
  - Finally, inside Earthquakeactivity.java I created a new intent to view the earthquake URI.
 # App Page
 ![App page](https://user-images.githubusercontent.com/46702069/68075903-36e10780-fd7c-11e9-8ab8-db67b96169f9.png)
-# USGS display after click on particular earthquake eventon list view
+# USGS display after click on particular earthquake event on list view
 ![image](https://user-images.githubusercontent.com/46702069/68077639-2721ed00-fd95-11e9-9c9e-7c98b86787fa.png)
 
 # Thank you for visiting!
